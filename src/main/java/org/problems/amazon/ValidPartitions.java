@@ -1,7 +1,7 @@
 import java.util.HashMap;
 import java.util.HashSet;
 
-public class Main {
+public class ValidPartitions {
     public static void main(String[] args)
     {
         //String mega = Mega.mega;

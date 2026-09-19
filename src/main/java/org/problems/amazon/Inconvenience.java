@@ -11,17 +11,27 @@ public class Inconvenience {
         Inconvenience inconvenience = new Inconvenience();
         List<List<Integer>> grid = new ArrayList<>();
 
-        List<Integer> row = new ArrayList<>(Arrays.asList(1,0,0,0,0,1));
-        List<Integer> row2 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0));
-        List<Integer> row3 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0));
-        List<Integer> row4 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0));
-        List<Integer> row5 = new ArrayList<>(Arrays.asList(1,0,0,0,0,0));
+        List<Integer> row = new ArrayList<>(Arrays.asList(1,0,0,0,0,0,0,0,0,0));
+        List<Integer> row2 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
+        List<Integer> row3 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
+        List<Integer> row4 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
+        List<Integer> row5 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
+        List<Integer> row6 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
+        List<Integer> row7 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
+        List<Integer> row8 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
+        List<Integer> row9 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
+        List<Integer> row10 = new ArrayList<>(Arrays.asList(0,0,0,0,0,0,0,0,0,0));
 
         grid.add(row);
         grid.add(row2);
         grid.add(row3);
         grid.add(row4);
         grid.add(row5);
+        grid.add(row6);
+        grid.add(row7);
+        grid.add(row8);
+        grid.add(row9);
+        grid.add(row10);
         int inconvenience2 = inconvenience.getMinInconvenience(grid);
         System.out.println(inconvenience2);
     }
